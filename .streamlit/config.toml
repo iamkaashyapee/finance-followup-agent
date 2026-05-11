@@ -1,0 +1,8 @@
+# Force light UI + readable charts (avoids white text on cream/paper when OS/browser uses dark mode)
+[theme]
+base = "light"
+primaryColor = "#c45c3e"
+backgroundColor = "#f3f0e8"
+secondaryBackgroundColor = "#fffcf7"
+textColor = "#141414"
+font = "sans serif"
